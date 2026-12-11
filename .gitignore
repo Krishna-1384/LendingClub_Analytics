@@ -1,0 +1,16 @@
+# Large datasets
+data/
+*.csv
+*.csv.gz
+*.zip
+
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+
+# Power BI temporary files
+*.pbix.tmp
