@@ -43,7 +43,7 @@ https://www.kaggle.com/datasets/wordsforthewise/lending-club
 - [x] Column selection
 - [x] Data cleaning
 - [x] Feature engineering
-- [ ] PostgreSQL analysis
+- [x] PostgreSQL analysis
 - [ ] Power BI dashboard
 - [ ] Business recommendations
 
