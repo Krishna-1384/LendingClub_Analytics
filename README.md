@@ -17,16 +17,6 @@ Approximately 2.26 million loan records.
 Source:
 https://www.kaggle.com/datasets/wordsforthewise/lending-club
 
-## Project Progress
-- [x] Dataset acquisition
-- [x] Data exploration
-- [x] Column selection
-- [x] Data cleaning
-- [x] Feature engineering
-- [ ] PostgreSQL analysis
-- [ ] Power BI dashboard
-- [ ] Business recommendations
-
 ## Status
 Work in progress.# LendingClub Loan Portfolio & Recovery Analytics
 
