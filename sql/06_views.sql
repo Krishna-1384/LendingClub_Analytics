@@ -59,23 +59,7 @@ GROUP BY grade;
 
 -- 4. Yearly Performance View
 
-CREATE OR REPLACE VIEW vw_yearly_performance AS
-SELECT loan_year,
-       COUNT(*) AS total_loans,
-       SUM(funded_amnt) AS total_funded_amount,
-       ROUND(AVG(funded_amnt), 2) AS avg_loan_amount,
-       ROUND(AVG(int_rate), 2) AS avg_interest_rate,
-       COUNT(*) FILTER (
-           WHERE loan_status LIKE '%Charged Off'
-       ) AS charged_off_loans,
-       ROUND(
-           100.0 * COUNT(*) FILTER (
-               WHERE loan_status LIKE '%Charged Off'
-           ) / NULLIF(COUNT(*), 0), 2
-       ) AS charge_off_rate
-FROM loans
-GROUP BY loan_year;
-
+c
 
 -- =====================================================
 -- Verify Created Views
